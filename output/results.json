@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T20:23:22.926930+00:00",
+  "timestamp": "2026-12-21T23:22:40.016485+00:00",
   "results": [
     {
       "source": "NVD",
@@ -335,6 +335,18 @@
       "cwe": "CWE-532",
       "published": "2026-11-10T20:18:52.660",
       "reference": "https://www.arista.com/en/support/advisories-notices/security-advisory/25038-security-advisory-0216",
+      "sdk": "IEEE 802.1X, WPA, WPA2, RSN, IEEE 802.11i"
+    },
+    {
+      "source": "NVD",
+      "id": "CVE-2026-156776",
+      "title": "",
+      "description": "hostapd through 2.12.2 built with CONFIG_IEEE80211BE as an AP MLD with IEEE 802.1X AKM contains a use-after-free vulnerability in sm_AUTH_PAE_AUTHENTICATED_Enter() in src/eapol_auth/eapol_auth_sm.c. Authenticated stations completing EAP on one link and reconnecting to another link with opportunistic key caching can trigger writes to the freed EAPOL state machine, corrupting heap memory and terminating hostapd.",
+      "severity": "MEDIUM",
+      "cvss": 6.3,
+      "cwe": "CWE-416",
+      "published": "2026-12-21T18:20:24.643",
+      "reference": "https://git.w1.fi/cgit/hostap/commit/?id=c1e546930e1501bbe868929c26f3c3161e8ea64c",
       "sdk": "IEEE 802.1X, WPA, WPA2, RSN, IEEE 802.11i"
     }
   ]
